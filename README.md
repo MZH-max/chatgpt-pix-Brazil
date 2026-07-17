@@ -4,7 +4,7 @@
 
 ## 安装依赖
 
-![RunGoCode交流互助群二维码](../qq-group.jpg)
+![RunGoCode交流互助群二维码](./qq-group.jpg)
 
 ```powershell
 pip install -r requirements.txt
